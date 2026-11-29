@@ -1,0 +1,24 @@
+---
+title: Milestone challenge
+---
+
+A community garden recorded the water collected by three rain gauges.
+
+| Gauge | Water collected |
+| --- | ---: |
+| Shed | 1.2 L |
+| Gate | 1,050 mL |
+| Path | 0.8 L |
+
+Make a new table with all amounts in milliliters. Write a short note naming
+the gauge that collected the most and stating how much more it collected than
+the gauge that collected the least. Keep the gauge names so someone else can
+check your conclusion against the original table.
+
+::: {.callout-tip collapse="true"}
+## Check your result
+
+The Shed, Gate, and Path gauges collected 1,200 mL, 1,050 mL, and 800 mL,
+respectively. The Shed gauge collected the most, 400 mL more than the Path
+gauge. Check that your table and note both include units.
+:::

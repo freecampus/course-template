@@ -1,0 +1,8 @@
+---
+title: Reading Small Datasets
+---
+
+Learn how to compare measurements recorded in different units and explain your
+conclusion using the original data.
+
+[Start the course](courses/reading-data/index.qmd)

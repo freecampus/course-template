@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+
+freecampus:
+  schema-version: 1
+  kind: course
+
+website:
+  title: Reading Small Datasets
+  page-navigation: true
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - href: index.qmd
+        text: Start here
+      - href: courses/reading-data/index.qmd
+        text: Course overview
+      - section: Compare measurements
+        contents:
+          - href: courses/reading-data/milestones/compare-measurements/index.qmd
+            text: Milestone overview
+          - section: Work with consistent units
+            contents:
+              - href: courses/reading-data/milestones/compare-measurements/units/consistent-units/index.qmd
+                text: Unit overview
+              - courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.qmd
+              - href: courses/reading-data/milestones/compare-measurements/units/consistent-units/challenge.qmd
+                text: Unit challenge
+          - href: courses/reading-data/milestones/compare-measurements/challenge.qmd
+            text: Milestone challenge
+  page-footer:
+    center: "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+
+format: html

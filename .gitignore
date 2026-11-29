@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Quarto output and local build state
+/docs/_site/
+/docs/.quarto/
+/docs/**/*.quarto_ipynb*
+/docs/**/*_files/
