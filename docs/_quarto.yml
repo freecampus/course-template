@@ -1,6 +1,13 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "**/*.qmd"
+    - "!_includes/**"
+    - "!_templates/**"
+  resources:
+    - downloads/course.pdf
+    - notebooks/**/*.ipynb
 
 freecampus:
   schema-version: 1
@@ -34,3 +41,6 @@ website:
     center: "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
 
 format: html
+
+execute:
+  enabled: false

@@ -1,0 +1,4 @@
+::: {.content-visible when-format="html"}
+[Download the practice notebook](/{{< meta colab_notebook >}}). Open the
+downloaded file in Google Colab or Jupyter to run and edit the examples.
+:::

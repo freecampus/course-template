@@ -1,62 +1,86 @@
 # FreeCampus Course Template
 
-A Quarto starter for a FreeCampus Community Course, based on the structure of
-[FreeCampus Python](https://github.com/freecampus/python). It includes a small
-[example course on reading data](docs/courses/reading-data/index.qmd) that you
-can preview before replacing it with your own material.
+A Quarto starter for a FreeCampus Community Course, based on
+[FreeCampus Python](https://github.com/freecampus/python). It includes an
+[example course on reading data](docs/courses/reading-data/index.qmd) with a
+lesson, unit challenge, milestone challenge, practice notebook, and PDF edition.
 
-## Start a course repository
+## Preview the course
 
-Create a repository from this template, or copy its files, including `.github/`
-and `.gitignore`, into a new repository. Install [Quarto](https://quarto.org/docs/get-started/)
-and run these commands from the repository root.
+Install [Conda](https://docs.conda.io/) and create the authoring environment. On
+Windows, use WSL for the Bash-based tasks.
 
 ```sh
-quarto preview docs
-quarto render docs
+conda env create --file conda.yaml
+conda activate freecampus-course
+poetry install
+poetry run makim docs.preview
 ```
 
-The rendered website is in `docs/_site/`. The sample uses plain QMD and
-needs no additional runtime. For a programming course, you can add runnable
-examples or Colab notebooks. Keep the QMD lesson as the source for both the
-website and any generated notebooks.
+Run `poetry run makim docs.build` to build the site in `docs/_site/` without
+starting the preview server. Authors who manage their own environment can
+install Python 3.10–3.13, Poetry 2.5.2, Node.js 22 or later, Bash, and Quarto
+1.11.9 instead of creating the Conda environment.
 
 ## Adapt the example
 
-1. Replace the website title in `docs/_quarto.yml`, the learner home in
-   `docs/index.qmd`, and the audience, prerequisites, and outcomes in your
-   course overview. Replace this README with guidance for your contributors.
-2. Put the course under `docs/courses/<course-id>/`. Keep an `index.qmd` for
-   the course, each milestone, and each unit. Place lessons directly in their
-   unit folder and include a `challenge.qmd` in every unit and every milestone.
-3. Use lowercase kebab-case for folder and lesson names. Update page links and
-   the explicit sidebar in `docs/_quarto.yml` when you rename or add a page.
-   Put each challenge after the material it draws on.
-4. Give learners an example, a chance to practice, and a way to check their
-   work. Use a clear expected result or a runnable check where practical.
-   Unit and milestone challenges are ungraded.
+1. Create a repository from this template or copy the files into a new
+   repository. Update the learner home, the site and book titles, and your
+   course audience, prerequisites, and outcomes.
+2. Under `docs/courses/<course-id>/`, give the course, each milestone, and each
+   unit an `index.qmd`. Put lessons directly in each unit folder. Give every
+   unit and milestone a `challenge.qmd`.
+3. Use lowercase kebab-case for folder and lesson names. Update page links, the
+   sidebar in `docs/_quarto.yml`, and the reading order in
+   `docs/_quarto-book.yml` when you rename or add pages.
+4. Give learners a concrete example, a chance to practice, and a way to check
+   their results. Use the [lesson](docs/_templates/lesson.qmd),
+   [unit challenge](docs/_templates/unit-challenge.qmd), and
+   [milestone challenge](docs/_templates/milestone-challenge.qmd) authoring
+   templates. Community courses and their challenges are ungraded.
 5. Keep `freecampus.kind: course` for a single course. For a journey, add a
-   second complete course under `docs/courses/`, set `freecampus.kind: journey`,
-   and update the home page and sidebar to show both courses and the learning
-   order. Keep `freecampus.schema-version: 1`.
+   second complete course, set `freecampus.kind: journey`, and update the home
+   page, sidebar, and book order. Keep `freecampus.schema-version: 1`.
 
 Use the [Course Author Guide](https://freecampus.org/course-author-guide/) and
 [Lesson Editorial Guidelines](https://freecampus.org/lesson-editorial-guidelines/)
-when writing material. For CI errors, see the
-[course structure checker troubleshooting guide](https://github.com/freecampus/freecampus-course-check/blob/main/TROUBLESHOOTING.md).
+when writing material.
+
+## Course downloads
+
+To generate a Colab-compatible practice notebook, set a unique
+`colab_notebook: notebooks/<path>.ipynb` in a lesson's front matter. Use
+runnable Quarto Python fences (`{python}`) and follow the example lesson's
+pattern for including `docs/_includes/colab-link.qmd`. Use
+`poetry run makim docs.site` to render the website and build the opted-in
+notebooks. Learners can download them and open them in Colab or Jupyter.
+
+The `poetry run makim docs.pdf` task renders the same QMD files using the Typst
+book profile and checks the resulting download. Keep the book order aligned with
+the course sequence.
+
+## Contributor checks
+
+Run `poetry run makim all.ci` for pre-commit, Prettier, Ruff, mypy, pytest, the
+optional Python package build, and the website and downloads. Install the Git
+hooks with `poetry run pre-commit install`. See the
+[structure checker troubleshooting guide](https://github.com/freecampus/freecampus-course-check/blob/main/TROUBLESHOOTING.md)
+for course structure errors.
+
+If you build a package for your course, rename the project and sample module in
+`pyproject.toml`, `src/course_template/`, and the package test, then run
+`poetry lock`. The Release workflow leaves package publishing disabled.
 
 ## Publish to GitHub Pages
 
-The included workflow validates course structure and renders the site on pull
-requests and pushes to `main`.
-
-To publish, set **Settings → Pages → Source** to **GitHub Actions** in your
-course repository. In the **Actions** tab, run the **Course website** workflow
-on `main`. Repeat that step when you want to publish updates.
+Set **Settings → Pages → Source** to **GitHub Actions**, then run the
+**Documentation** workflow from `main`. To publish automatically on future
+pushes to `main`, set the Actions repository variable `PUBLISH_COURSE_SITE` to
+`true` after configuring Pages.
 
 ## License
 
-This template is licensed under [Creative Commons Attribution-ShareAlike 4.0
-International (CC BY-SA 4.0)](LICENSE). The structure follows
-[FreeCampus Python](https://github.com/freecampus/python). The sample content
-was written for this template.
+The template and example course are licensed under
+[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).
+See [upstream notices](LICENSES/README.md) for infrastructure adapted from
+FreeCampus Python.

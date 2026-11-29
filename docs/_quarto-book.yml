@@ -1,0 +1,21 @@
+project:
+  type: book
+  output-dir: _book
+book:
+  title: Reading Small Datasets
+  author: FreeCampus contributors
+  output-file: course
+  chapters:
+    - index.qmd
+    - courses/reading-data/index.qmd
+    - courses/reading-data/milestones/compare-measurements/index.qmd
+    - courses/reading-data/milestones/compare-measurements/units/consistent-units/index.qmd
+    - courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.qmd
+    - courses/reading-data/milestones/compare-measurements/units/consistent-units/challenge.qmd
+    - courses/reading-data/milestones/compare-measurements/challenge.qmd
+format:
+  typst:
+    toc: true
+    papersize: a4
+execute:
+  enabled: false

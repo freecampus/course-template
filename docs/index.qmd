@@ -6,3 +6,11 @@ Learn how to compare measurements recorded in different units and explain your
 conclusion using the original data.
 
 [Start the course](courses/reading-data/index.qmd)
+
+::: {.content-visible when-format="html"}
+[Download the course PDF](/downloads/course.pdf)
+:::
+
+::: {.content-visible when-format="typst"}
+Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+:::

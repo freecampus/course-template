@@ -1,0 +1,10 @@
+name: freecampus-course
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python>=3.10,<3.14
+  - poetry=2.5.2
+  - nodejs>=22
+  - quarto=1.11.9
+  - pip

@@ -1,6 +1,7 @@
 ---
 title: Convert measurements to a shared unit
 description: Convert liters to milliliters and use the result to compare two volumes.
+colab_notebook: notebooks/reading-data/compare-measurements/consistent-units/convert-measurements.ipynb
 ---
 
 Two gardeners recorded how much rainwater they collected.
@@ -28,7 +29,9 @@ between the North and South gardens in order from smallest to largest.
 
 If you have Python available, you can also run this check.
 
-```python
+```{python}
 third_garden_ml = 1.5 * 1000
 assert 750 < third_garden_ml < 2000, "Convert 1.5 liters to milliliters first."
 ```
+
+{{< include ../../../../../../_includes/colab-link.qmd >}}

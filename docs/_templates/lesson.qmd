@@ -1,0 +1,17 @@
+---
+title: Replace with the skill this lesson teaches
+description: Describe what the learner will be able to do.
+---
+
+Name a task the learner can complete and any prior knowledge they need. Show
+a worked example using the same task.
+
+## Try it
+
+Give the learner a new case to work through and a way to check the result.
+
+::: {.callout-tip collapse="true"}
+## Check your work
+
+Explain what a successful result looks like and how to fix a common mistake.
+:::

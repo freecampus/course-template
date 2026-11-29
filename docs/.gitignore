@@ -1,0 +1,8 @@
+/.quarto/
+/_book/
+/_site/
+**/*.quarto_ipynb*
+**/*_files/
+
+**/*.quarto_ipynb
+/notebooks/

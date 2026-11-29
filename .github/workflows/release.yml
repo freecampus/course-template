@@ -1,0 +1,17 @@
+name: Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release-disabled:
+    name: Package publishing disabled
+    runs-on: ubuntu-latest
+    steps:
+      - name: Explain release status
+        run: |
+          echo "Package publishing is disabled."
+          echo "Use the Documentation workflow to publish the course site."
