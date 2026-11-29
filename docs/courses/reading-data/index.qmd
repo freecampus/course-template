@@ -1,0 +1,12 @@
+---
+title: Course overview
+---
+
+This course is for beginners who can multiply whole numbers and read a simple
+table. You can do all the activities with a phone and a place to take notes.
+
+By the end, you will be able to convert liters to milliliters, compare
+measurements in a shared unit, and write a conclusion someone else can check.
+
+1. [Compare measurements](milestones/compare-measurements/index.qmd).
+2. Finish with the [milestone challenge](milestones/compare-measurements/challenge.qmd).

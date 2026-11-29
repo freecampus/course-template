@@ -1,0 +1,37 @@
+---
+title: Convert measurements to a shared unit
+description: Convert liters to milliliters and use the result to compare two volumes.
+colab_notebook: notebooks/reading-data/compare-measurements/consistent-units/convert-measurements.ipynb
+---
+
+Two gardeners recorded how much rainwater they collected.
+
+| Garden | Water collected |
+| --- | ---: |
+| North | 2 L |
+| South | 750 mL |
+
+Which garden collected more? First, make both measurements use the same unit.
+One liter holds 1,000 milliliters, so 2 L is 2 × 1,000 = 2,000 mL.
+The North garden collected more because 2,000 mL is greater than 750 mL.
+
+## Try it
+
+A third garden collected 1.5 L. Write that amount in milliliters and place it
+between the North and South gardens in order from smallest to largest.
+
+::: {.callout-tip collapse="true"}
+## Check your answer
+
+1.5 L is 1,500 mL. From smallest to largest, the amounts are 750 mL,
+1,500 mL, and 2,000 mL.
+:::
+
+If you have Python available, you can also run this check.
+
+```{python}
+third_garden_ml = 1.5 * 1000
+assert 750 < third_garden_ml < 2000, "Convert 1.5 liters to milliliters first."
+```
+
+{{< include ../../../../../../_includes/colab-link.qmd >}}

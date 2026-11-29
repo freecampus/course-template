@@ -1,0 +1,96 @@
+backend: bash
+groups:
+  all:
+    tasks:
+      ci:
+        help: Run lint, tests, package build, and docs build
+        hooks:
+          pre-run:
+            - task: tests.linter
+            - task: tests.unit
+            - task: package.build
+            - task: docs.build
+
+  clean:
+    tasks:
+      tmp:
+        help: Clean generated site, book, package, and lint/test caches
+        run: |
+          rm -rf docs/_site docs/_book docs/.quarto docs/notebooks build dist
+          rm -f docs/downloads/course.pdf
+          rm -rf .mypy_cache .pytest_cache .ruff_cache
+
+  docs:
+    tasks:
+      build:
+        help: Build the site, notebooks, and downloadable PDF
+        hooks:
+          pre-run:
+            - task: docs.pdf
+            - task: docs.site
+
+      site:
+        help: Render the website and generate practice notebooks
+        run: quarto render docs
+        hooks:
+          pre-run:
+            - task: docs.notebooks
+
+      notebooks:
+        help: Generate practice notebooks from lesson sources
+        run: python scripts/build_colab_notebooks.py
+
+      pdf:
+        help: Build and verify the downloadable PDF
+        run: |
+          set -e
+          python scripts/build_course_pdf.py
+          python scripts/verify_course_pdf.py
+
+      render:
+        help: Alias for docs.build
+        hooks:
+          pre-run:
+            - task: docs.build
+
+      preview:
+        help: Build course downloads and preview the Quarto site
+        hooks:
+          pre-run:
+            - task: docs.build
+        run: quarto preview docs
+
+  tests:
+    tasks:
+      linter:
+        help: Run the repository's pre-commit lint hooks
+        run: pre-commit run --all-files --show-diff-on-failure
+
+      unit:
+        help: Run unit tests
+        run: pytest
+
+      ci:
+        help: Run lint, unit tests, and docs build
+        hooks:
+          pre-run:
+            - task: tests.linter
+            - task: tests.unit
+            - task: docs.build
+
+  package:
+    tasks:
+      build:
+        help: Build the optional Python package with Poetry
+        run: poetry build --clean
+
+  release:
+    tasks:
+      dry:
+        help: Preview the semantic-release result without publishing
+        run: |
+          env npm_config_ignore_scripts=true npx --yes \
+            -p semantic-release \
+            -p @semantic-release/commit-analyzer \
+            -p @semantic-release/release-notes-generator \
+            semantic-release --dry-run --no-ci

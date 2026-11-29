@@ -1,0 +1,11 @@
+---
+title: Unit challenge
+---
+
+Give learners one task that combines the skills they practiced in this unit.
+Describe what they should produce and provide any data or materials they need.
+
+## Check your result
+
+State what a learner can check for themselves. Provide a worked solution,
+a concrete expected result, or runnable assertions where appropriate.

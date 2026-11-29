@@ -1,0 +1,9 @@
+---
+title: Work with consistent units
+---
+
+A larger number can represent a smaller amount when the units differ. In this
+unit, you will put volumes in milliliters before comparing them.
+
+1. Practice [converting measurements](convert-measurements.qmd).
+2. Compare two amounts in the [unit challenge](challenge.qmd).

@@ -1,0 +1,10 @@
+---
+title: Compare measurements
+---
+
+Your goal is to make a fair comparison when the same quantity is recorded in
+different units.
+
+Start with [Work with consistent units](units/consistent-units/index.qmd).
+After completing the unit challenge, use the [milestone challenge](challenge.qmd)
+to explain a comparison across three records.

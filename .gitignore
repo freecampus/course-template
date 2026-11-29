@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FreeCampus local planning and generated content
+PLAN.md
+.codex/
+.quarto-tmp/
+pytest-of-*/
+/*.makim

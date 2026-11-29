@@ -1,0 +1,13 @@
+---
+title: Unit challenge
+---
+
+A container holds 1 L and a bottle holds 900 mL. Convert both amounts to
+milliliters, then write which holds more and by how much.
+
+::: {.callout-tip collapse="true"}
+## Check your comparison
+
+The container holds 1,000 mL. It holds 100 mL more than the bottle.
+Your answer should show both amounts, the difference, and the unit.
+:::
