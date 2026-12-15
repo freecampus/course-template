@@ -8,7 +8,10 @@ conclusion using the original data.
 [Start the course](courses/reading-data/index.qmd)
 
 ::: {.content-visible when-format="html"}
-[Download the course PDF](/downloads/course.pdf)
+::: {.fc-actions}
+[Download PDF](/downloads/course.pdf){.btn .btn-outline-primary}
+[Install app](install.html){.btn .btn-outline-primary data-fc-install=""}
+:::
 :::
 
 ::: {.content-visible when-format="typst"}
