@@ -1,0 +1,92 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Reading Small Datasets",
+    "section": "",
+    "text": "Learn how to compare measurements recorded in different units and explain your conclusion using the original data.\nStart the course\n\nDownload PDF Install app",
+    "crumbs": [
+      "Start here"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.html",
+    "href": "courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.html",
+    "title": "Convert measurements to a shared unit",
+    "section": "",
+    "text": "Two gardeners recorded how much rainwater they collected.\nWhich garden collected more? First, make both measurements use the same unit. One liter holds 1,000 milliliters, so 2 L is 2 × 1,000 = 2,000 mL. The North garden collected more because 2,000 mL is greater than 750 mL.",
+    "crumbs": [
+      "Compare measurements",
+      "Work with consistent units",
+      "Convert measurements to a shared unit"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.html#try-it",
+    "href": "courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.html#try-it",
+    "title": "Convert measurements to a shared unit",
+    "section": "Try it",
+    "text": "Try it\nA third garden collected 1.5 L. Write that amount in milliliters and place it between the North and South gardens in order from smallest to largest.\n\n\n\n\n\n\nTipCheck your answer\n\n\n\n\n\n1.5 L is 1,500 mL. From smallest to largest, the amounts are 750 mL, 1,500 mL, and 2,000 mL.\n\n\n\nIf you have Python available, you can also run this check.\n\nthird_garden_ml = 1.5 * 1000\nassert 750 &lt; third_garden_ml &lt; 2000, \"Convert 1.5 liters to milliliters first.\"\n\nDownload the practice notebook. Open the downloaded file in Google Colab or Jupyter to run and edit the examples.",
+    "crumbs": [
+      "Compare measurements",
+      "Work with consistent units",
+      "Convert measurements to a shared unit"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/milestones/compare-measurements/index.html",
+    "href": "courses/reading-data/milestones/compare-measurements/index.html",
+    "title": "Compare measurements",
+    "section": "",
+    "text": "Your goal is to make a fair comparison when the same quantity is recorded in different units.\nStart with Work with consistent units. After completing the unit challenge, use the milestone challenge to explain a comparison across three records.",
+    "crumbs": [
+      "Compare measurements",
+      "Milestone overview"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/index.html",
+    "href": "courses/reading-data/index.html",
+    "title": "Course overview",
+    "section": "",
+    "text": "This course is for beginners who can multiply whole numbers and read a simple table. You can do all the activities with a phone and a place to take notes.\nBy the end, you will be able to convert liters to milliliters, compare measurements in a shared unit, and write a conclusion someone else can check.\n\nCompare measurements.\nFinish with the milestone challenge.",
+    "crumbs": [
+      "Course overview"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/milestones/compare-measurements/challenge.html",
+    "href": "courses/reading-data/milestones/compare-measurements/challenge.html",
+    "title": "Milestone challenge",
+    "section": "",
+    "text": "A community garden recorded the water collected by three rain gauges.\n\n\n\nGauge\nWater collected\n\n\n\n\nShed\n1.2 L\n\n\nGate\n1,050 mL\n\n\nPath\n0.8 L\n\n\n\nMake a new table with all amounts in milliliters. Write a short note naming the gauge that collected the most and stating how much more it collected than the gauge that collected the least. Keep the gauge names so someone else can check your conclusion against the original table.\n\n\n\n\n\n\nTipCheck your result\n\n\n\n\n\nThe Shed, Gate, and Path gauges collected 1,200 mL, 1,050 mL, and 800 mL, respectively. The Shed gauge collected the most, 400 mL more than the Path gauge. Check that your table and note both include units.",
+    "crumbs": [
+      "Compare measurements",
+      "Milestone challenge"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/milestones/compare-measurements/units/consistent-units/challenge.html",
+    "href": "courses/reading-data/milestones/compare-measurements/units/consistent-units/challenge.html",
+    "title": "Unit challenge",
+    "section": "",
+    "text": "A container holds 1 L and a bottle holds 900 mL. Convert both amounts to milliliters, then write which holds more and by how much.\n\n\n\n\n\n\nTipCheck your comparison\n\n\n\n\n\nThe container holds 1,000 mL. It holds 100 mL more than the bottle. Your answer should show both amounts, the difference, and the unit.",
+    "crumbs": [
+      "Compare measurements",
+      "Work with consistent units",
+      "Unit challenge"
+    ]
+  },
+  {
+    "objectID": "courses/reading-data/milestones/compare-measurements/units/consistent-units/index.html",
+    "href": "courses/reading-data/milestones/compare-measurements/units/consistent-units/index.html",
+    "title": "Work with consistent units",
+    "section": "",
+    "text": "A larger number can represent a smaller amount when the units differ. In this unit, you will put volumes in milliliters before comparing them.\n\nPractice converting measurements.\nCompare two amounts in the unit challenge.",
+    "crumbs": [
+      "Compare measurements",
+      "Work with consistent units",
+      "Unit overview"
+    ]
+  }
+]
