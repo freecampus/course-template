@@ -5,6 +5,10 @@ A Quarto starter for a FreeCampus Community Course, based on
 [example course on reading data](docs/courses/reading-data/index.qmd) with a
 lesson, unit challenge, milestone challenge, practice notebook, and PDF edition.
 
+Learners can choose **Install app** on the home page or in a page footer. The
+app opens the online course from the home screen. The PDF is available
+separately for offline reading.
+
 ## Preview the course
 
 Install [Conda](https://docs.conda.io/) and create the authoring environment. On
@@ -41,6 +45,11 @@ install Python 3.10–3.13, Poetry 2.5.2, Node.js 22 or later, Bash, and Quarto
 5. Keep `freecampus.kind: course` for a single course. For a journey, add a
    second complete course, set `freecampus.kind: journey`, and update the home
    page, sidebar, and book order. Keep `freecampus.schema-version: 1`.
+6. Set `name`, `short_name`, and `description` in
+   [the web app manifest](docs/manifest.webmanifest). Keep the relative
+   `start_url` and `scope` so each course gets its own app under its deployed
+   path. Test **Install app** over HTTPS or on localhost. Browsers without an
+   install prompt open the [installation guide](docs/install.html).
 
 Use the [Course Author Guide](https://freecampus.org/course-author-guide/) and
 [Lesson Editorial Guidelines](https://freecampus.org/lesson-editorial-guidelines/)

@@ -1,0 +1,23 @@
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="/assets/freecampus-192.png" />
+<meta name="theme-color" content="#173f35" />
+<script defer src="/assets/install.js"></script>
+<style>
+  .fc-actions > p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  body:has(.fc-actions) footer [data-fc-install] {
+    display: none;
+  }
+  @media (max-width: 32rem) {
+    .fc-actions .btn {
+      flex: 1 0 auto;
+      padding-block: 0.55rem;
+    }
+    .fc-actions .btn-primary {
+      flex-basis: 100%;
+    }
+  }
+</style>
