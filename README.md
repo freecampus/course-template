@@ -73,10 +73,19 @@ If you build a package for your course, rename the project and sample module in
 
 ## Publish to GitHub Pages
 
-Set **Settings → Pages → Source** to **GitHub Actions**, then run the
-**Documentation** workflow from `main`. To publish automatically on future
-pushes to `main`, set the Actions repository variable `PUBLISH_COURSE_SITE` to
-`true` after configuring Pages.
+The **Documentation** workflow builds the site and PDF on every pull request.
+Only pushes to `main` and manual runs on `main` publish the contents of
+`docs/_site/` to `gh-pages`.
+
+1. Wait for the first successful **Documentation** run on `main` to create
+   `gh-pages`. You can also start it from **Actions → Documentation → Run
+   workflow**.
+2. In **Settings → Pages → Build and deployment**, choose **Deploy from a
+   branch**.
+3. Select `gh-pages` and `/ (root)`, then click **Save**.
+
+Edit sources on `main` through pull requests. Each deployment replaces the
+generated branch and its history.
 
 ## License
 
